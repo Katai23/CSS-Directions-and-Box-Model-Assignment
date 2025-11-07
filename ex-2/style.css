@@ -1,1 +1,34 @@
 /* Start coding here */
+* {
+ box-sizing: border-box;
+}
+
+html, body { height: 100%; margin:0; padding:0; }
+
+
+#wrapper {
+  border: 16px solid lightgrey;
+  
+  height:100%;
+  border-radius: 15px;
+}
+
+#container {
+  border:16px solid black;
+  height:100%;
+}
+
+#content{
+   background-color:khaki;
+   text-align:center;
+   
+   border: 24px solid crimson;
+   
+   padding: 30px;
+   height:100%;
+}
+
+#content h1 {
+	font-size: 72px;
+}
+
